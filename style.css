@@ -1,0 +1,35 @@
+body {
+  background-color: #0a0f1c;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #04122b;
+  color: white;
+}
+ul {
+  display: flex;
+  gap: 24px;
+}
+li {
+  list-style-type: none;
+}
+button {
+  background-color: green;
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+  padding: 14px;
+}
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 80px;
+  color: white;
+}
+img {
+  border-radius: 22px;
+}
